@@ -1,3 +1,8 @@
-# UC1 - Application Entry
+# Use Case 1 (UC1)
 
-This branch contains UC1.java implementation.
+## File:
+UC1.java
+
+## Description:
+Application Entry & Welcome Message
+
